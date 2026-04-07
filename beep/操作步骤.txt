@@ -1,0 +1,7 @@
+1. 编译： arm-linux-gcc buz_test.c -o buz_test
+2. 传输： rx buz_test
+3.  驱动： rx gec6818_beep.ko
+4.  修改权限： chmod 777 buz_test gec6818_beep.ko
+5. 安装驱动： insmod gec6818_beep.ko
+注意：insmod: can't insert 'gec6818_beep.ko': File exists
+	表示已经是安装过了，可以不用再安装
